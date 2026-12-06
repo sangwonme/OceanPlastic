@@ -17,3 +17,9 @@ catboost_info/
 dataset/tides/
 outputs/tides_features.csv
 dataset/geo/site_labels_tides.csv
+
+# 해수욕장 세균 예측 (bacteria/): 원자료·내려받은 자료·가상환경
+bacteria/data/*
+!bacteria/data/site_labels.csv
+bacteria/.venv/
+bacteria/*.log
