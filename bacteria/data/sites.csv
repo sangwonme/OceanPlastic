@@ -1,0 +1,647 @@
+site,lat,lng,beach
+s0,33.62929,-117.95968,Huntington State Beach
+s1,34.373398,-119.476088,Rincon Beach
+s10,33.65201,-117.99736,Huntington City Beach
+s100,37.83352,-122.4747,Fort Baker Horseshoe Cove
+s101,33.21465,-117.19915,USMC Camp Pendleton
+s102,37.765825,-122.27506,Crown Beach (Alameda Co)
+s103,32.77535,-117.23005,Mission Bay
+s104,32.68012,-117.126294,San Diego Bay
+s105,32.680087,-117.132953,San Diego Bay
+s106,32.722981,-117.188651,San Diego Bay
+s107,32.730431,-117.2139,San Diego Bay
+s108,32.712515,-117.211663,San Diego Bay
+s109,32.717576,-117.231982,San Diego Bay
+s11,33.60563,-117.92425,Newport Beach
+s110,32.673485,-117.166872,San Diego Bay
+s111,32.695703,-117.238877,San Diego Bay
+s112,32.677368,-117.171906,San Diego Bay
+s113,32.696037,-117.152278,San Diego Bay
+s114,32.708089,-117.172318,San Diego Bay
+s115,32.621017,-117.103313,San Diego Bay
+s116,32.722295,-117.207407,San Diego Bay
+s117,32.691551,-117.146429,San Diego Bay
+s118,37.80567,-122.4569176,Crissy Field
+s119,37.8066,-122.4519,Crissy Field
+s12,34.275661,-119.293034,Promenade Park Beach
+s120,37.7096,-122.3899,Candlestick Point
+s121,37.70917,-122.3823,Candlestick Point
+s122,32.4191,-117.0973,"Baja California, MEXICO"
+s123,32.4987,-117.123,"Baja California, MEXICO"
+s124,32.5257,-117.124,"Baja California, MEXICO"
+s125,33.4595,-117.6905,Dana Point Harbor
+s126,33.46133,-117.7055,Dana Point Harbor
+s127,37.22621,-122.4094,Bean Hollow State Beach
+s128,33.71718,-118.06924,Huntington Harbour
+s129,33.72842,-118.08184,Huntington Harbour
+s13,34.27362,-119.2888336,San Buenaventura State Beach
+s130,33.72527,-118.05648,Huntington Harbour
+s131,33.69583,-118.046,Huntington Harbour
+s132,33.72895,-118.0647,Huntington Harbour
+s133,33.72094,-118.07125,Huntington Harbour
+s134,33.72045,-118.06514,Huntington Harbour
+s135,33.72644,-118.07126,Huntington Harbour
+s136,33.71617,-118.06443,Huntington Harbour
+s137,39.30246,-123.7937715,Big River-Mendocino Bay Headlands SP
+s138,37.754289,-122.251743,Crown Beach (Alameda Co)
+s139,38.68346,-123.4324089,Black Point Regional Park Beach
+s14,34.272228,-119.285178,San Buenaventura State Beach
+s140,39.61401,-123.7825513,Chadbourne Gulch
+s141,33.60578,-117.886,Newport Bay
+s142,33.60871,-117.89053,Newport Bay
+s143,33.60833,-117.89493,Newport Bay
+s144,33.61259,-117.90758,Newport Bay
+s145,33.61495,-117.91957,Newport Bay
+s146,33.62082,-117.93664,Newport Bay
+s147,33.61834,-117.93426,Newport Bay
+s148,33.61614,-117.93092,Newport Bay
+s149,33.6152,-117.92689,Newport Bay
+s15,34.36863,-119.454895,La Conchita Beach
+s150,33.60898,-117.92571,Newport Bay
+s151,33.60838,-117.92035,Newport Bay
+s152,33.60637,-117.91278,Newport Bay
+s153,33.60556,-117.9037,Newport Bay
+s154,33.60419,-117.89332,Newport Bay
+s155,33.59875,-117.88257,Newport Bay
+s156,33.59489,-117.87813,Newport Bay
+s157,33.61595,-117.89215,Newport Bay
+s158,33.63078,-117.88566,Newport Bay
+s159,33.6395,-117.8863333,Newport Bay
+s16,34.263737,-119.275887,San Buenaventura State Beach
+s160,33.62455,-117.8933333,Newport Bay
+s161,33.61327,-117.89902,Newport Bay
+s162,33.61711,-117.90402,Newport Bay
+s163,33.60639,-117.89939,Newport Bay
+s164,33.60976,-117.91425,Newport Bay
+s165,33.60226,-117.8828,Newport Bay
+s166,33.6203,-117.9286667,Newport Bay
+s167,33.62741,-117.94732,Newport Slough
+s168,33.62977,-117.95287,Newport Slough
+s169,37.90515,-122.6829833,Bolinas Beach
+s17,37.757306,-122.259216,Crown Beach (Alameda Co)
+s170,33.51051,-117.75286,Aliso County Beach
+s171,33.462732,-117.683309,Doheny State Beach
+s172,33.46768,-117.6818991,Doheny State Beach
+s173,38.30492,-123.057075,Campbell Cove State Beach
+s174,39.36057,-123.8180592,Caspar Headlands SB
+s175,35.4334,-120.8876812,Cayucos Beach
+s176,35.44834,-120.9055292,Cayucos Beach
+s177,36.5545,-121.93053,Carmel Beach
+s178,33.46202,-117.68914,Doheny State Beach
+s179,39.6243,-123.784,Chadbourne Gulch
+s18,34.2569,-119.2715302,San Buenaventura State Beach
+s180,38.00042,-122.4610167,China Camp
+s181,40.98775,-124.12064,Clam Beach Co. Park
+s182,33.54195,-117.7854341,Laguna Beach
+s183,33.55116,-117.8078333,Laguna Beach
+s184,33.56056,-117.8217941,Crystal Cove State Park
+s185,33.59,-117.8753333,Newport Beach
+s186,33.57404,-117.8401711,Crystal Cove State Park
+s187,33.65508,-117.8456976,Newport Bay
+s188,33.5643,-117.8279149,Crystal Cove State Park
+s189,33.58208,-117.8562793,Crystal Cove State Park
+s19,33.66385,-118.01322,Huntington City Beach
+s190,33.65282,-117.884073,Newport Bay
+s191,37.5893,-122.328,Coyote Point County Park
+s192,33.147393,-117.333249,Agua Hedionda Lagoon
+s193,33.74261,-118.1150355,Seal Beach Surfside
+s194,33.74663,-118.1128085,Seal Beach Surfside
+s195,33.48121,-117.7246204,Salt Creek County Beach
+s196,34.0367,-118.61012,Malibu Beach
+s197,34.03757,-118.67631,Surfrider Beach
+s198,34.03143,-118.68204,Malibu Lagoon State Beach
+s199,34.03329,-118.73389,Puerco Beach
+s2,34.310402,-119.35891,Solimar Beach
+s20,33.6009,-117.90283,Newport Beach
+s200,34.02908,-118.75366,Dan Blocker County Beach
+s201,34.02071,-118.78616,Paradise Cove
+s202,34.01393,-118.81942,Zuma Beach
+s203,34.0296,-118.84182,Zuma Beach
+s204,34.04241,-118.91559,Nicholas Canyon County Beach
+s205,34.04558,-118.93336,Leo Carillo State Beach
+s206,34.03934,-118.55052,Will Rogers State Beach
+s207,34.03833,-118.54393,Will Rogers State Beach
+s208,34.03477,-118.53611,Will Rogers State Beach
+s209,34.02,-118.51038,Santa Monica State Beach
+s21,34.25377,-119.2701111,Marina Park Beach
+s210,34.01475,-118.50405,Santa Monica State Beach
+s211,34.00199,-118.48979,Santa Monica State Beach
+s212,33.98933,-118.47857,Venice City Beach
+s213,33.97826,-118.46714,Venice City Beach
+s214,33.96768,-118.45994,Venice City Beach
+s215,33.94064,-118.44226,Dockweiler State Beach
+s216,33.92331,-118.43326,Dockweiler State Beach
+s217,33.91592,-118.42926,El Segundo Beach
+s218,33.89441,-118.41868,Manhattan Beach
+s219,33.87146,-118.40663,Hermosa Beach
+s22,34.24641,-119.2680511,Penninsula Beach
+s220,33.85203,-118.39971,Hermosa Beach
+s221,33.83207,-118.39071,Redondo Beach
+s222,33.34297,-118.324,Avalon Beach
+s223,33.34503,-118.327,Avalon Beach
+s224,38.249,-122.968,Dillon Beach
+s225,36.60104,-121.88727,Del Monte Beach
+s226,38.3134,-123.043222,Doran Regional Park Beach
+s227,38.02728,-122.9614833,Drake's Beach
+s228,37.4823,-122.453,Dunes State Beach
+s229,32.572665227,-117.133201012,"Imperial Beach municipal beach, other"
+s23,34.23971,-119.2668381,Surfers Knoll Beach
+s230,32.587527,-117.132598,"Imperial Beach municipal beach, other"
+s231,32.578155,-117.133347,Imperial Beach pier area
+s232,32.581041,-117.133452,Imperial Beach pier area
+s233,32.68184,-117.18526,Coronado City beaches
+s234,32.683654,-117.191172,Coronado City beaches
+s235,32.685586,-117.194319,Coronado north beach
+s236,32.68578,-117.204638,Coronado north beach
+s237,32.69012298,-117.164403749,San Diego Bay
+s238,32.63631,-117.1411,San Diego Bay
+s239,32.629798,-117.136906,San Diego Bay
+s24,34.22334,-119.2612457,McGrath State Beach
+s240,32.707794,-117.237025,San Diego Bay
+s241,32.628801978,-117.108093878,San Diego Bay
+s242,32.651176,-117.105712,San Diego Bay
+s243,32.672289,-117.117436,San Diego Bay
+s244,32.7179,-117.1735,San Diego Bay
+s245,32.728338648,-117.20994367,Spanish Landing Park
+s246,32.7108,-117.231,San Diego Bay
+s247,32.714767645,-117.224159725,San Diego Bay
+s248,32.735192,-117.255806,Sunset Cliffs Park
+s249,32.7951,-117.21634,"Mission Bay, De Anza Cove"
+s25,34.21899,-119.2593536,McGrath State Beach
+s250,32.76353,-117.25326,Mission Beach
+s251,32.7824,-117.2537,Mission Beach
+s252,32.7945,-117.2562,Pacific Beach
+s253,32.7999829,-117.258732,Pacific Beach
+s254,32.8067,-117.2643,Tourmaline Surfing Park
+s255,32.8263,-117.2795,WindanSea Beach
+s256,32.8294,-117.2805,WindanSea Beach
+s257,32.8341,-117.2815,Marine Street Beach
+s258,32.837,-117.281,Marine Street Beach
+s259,32.8439,-117.2791,Whispering Sands  Nicholson Pt.
+s26,33.67565,-118.02853,Huntington City Beach
+s260,32.8467,-117.278863,South Casa Beach S.D.
+s261,32.8498592,-117.2749324,Shell Beach
+s262,32.8556,-117.2581,La Jolla Shores Beach
+s263,32.859,-117.256,La Jolla Shores Beach
+s264,32.863,-117.2547,La Jolla Shores Beach
+s265,32.86585,-117.25526,La Jolla Shores Beach
+s266,32.9421,-117.2623,Torrey Pines State Beach
+s267,32.9556,-117.26785,Del Mar City Beach
+s268,32.96,-117.268555777,Powerhouse Park 15th Street
+s269,32.9753,-117.270605452,San Dieguito River Beach
+s27,33.59426,-117.88161,Newport Beach
+s270,32.9855,-117.273640785,Seascape Beach Park
+s271,33.0283,-117.2889,San Elijo State Beach
+s272,33.02597,-117.28679,San Elijo State Beach
+s273,33.0344,-117.2931,Swami's Park
+s274,33.0481,-117.2989,Moonlight Beach
+s275,33.0644,-117.305,Leucadia
+s276,33.076405,-117.310332,Leucadia
+s277,33.0866,-117.313433196,South Carlsbad State Beach
+s278,33.145,-117.3409,Agua Hedionda Lagoon
+s279,33.144618,-117.33729,Agua Hedionda Lagoon
+s28,34.20876,-119.2544937,McGrath State Beach
+s280,33.138,-117.3398,Carlsbad State Beach
+s281,33.1454,-117.3451,Carlsbad State Beach
+s282,33.1554,-117.3514,Carlsbad municipal beach
+s283,33.15868,-117.3546,Carlsbad municipal beach
+s284,33.16356,-117.35793,Carlsbad municipal beach
+s285,33.18618,-117.37744,"Oceanside municipal beach, other"
+s286,33.21835,-117.40617,USMC Camp Pendleton
+s287,33.237929,-117.417569,USMC Camp Pendleton
+s288,33.3805,-117.5785,USMC Camp Pendleton
+s289,33.10061,-117.3194,South Carlsbad State Beach
+s29,34.19789,-119.2486877,Oxnard Beach
+s290,33.106306,-117.321583,South Carlsbad State Beach
+s291,33.11572,-117.3255,South Carlsbad State Beach
+s292,33.119222,-117.327111,South Carlsbad State Beach
+s293,33.1285,-117.333806,South Carlsbad State Beach
+s294,37.5242,-122.5177731,Fitzgerald Marine (Moss Beach)
+s295,32.7561,-117.253576204,"Dog Beach, O.B."
+s296,32.8167,-117.2732,La Jolla Shores Beach
+s297,32.8395,-117.2825,Whispering Sands  Nicholson Pt.
+s298,32.8778,-117.2514,Torrey Pines City Beach
+s299,32.9345,-117.261955166,Torrey Pines State Beach
+s3,34.37538,-119.4730453,Rincon Beach
+s30,34.19532,-119.2474213,Oxnard Beach
+s300,37.46721,-122.446792,Francis State Beach
+s301,36.42025,-121.91424,Garrapata State Beach
+s302,37.16455,-122.36263,Gazos Creek Access
+s303,39.454,-123.812,Glass Beach
+s304,38.44084,-123.125277,Goat Rock State Park Beach
+s305,38.176,-122.8624667,Golden Hinde
+s306,39.1293,-123.719,Greenwood SB
+s307,38.76225,-123.5312859,Gualala Regional Park Beach
+s308,39.417,-123.8129096,Hare Creek
+s309,35.29028,-120.8816936,Montana De Oro
+s31,33.59315,-117.87556,Newport Beach
+s310,38.1326,-122.8934167,Heart's Desire
+s311,35.64295,-121.187299,Hearst Memorial State Beach
+s312,33.71333,-118.283,Inner Cabrillo Beach
+s313,34.0351,-118.67853,Malibu Lagoon State Beach
+s314,33.96077,-118.4555,Dockweiler State Beach
+s315,33.95702,-118.45196,Dockweiler State Beach
+s316,33.93071,-118.43711,Dockweiler State Beach
+s317,33.90187,-118.42176,Manhattan Beach
+s318,33.88345,-118.41276,Manhattan Beach
+s319,33.86112,-118.4027,Hermosa Beach
+s32,34.35522,-119.4414444,Mussel Shoals Beach
+s320,33.8381,-118.39081,Redondo Beach
+s321,33.81902,-118.39081,Redondo Beach
+s322,33.8044,-118.39424,Torrance Beach
+s323,34.0385,-118.58196,Topanga State Beach
+s324,34.02645,-118.51955,Will Rogers State Beach
+s325,34.00806,-118.49657,Santa Monica State Beach
+s326,34.00497,-118.49296,Santa Monica State Beach
+s327,33.99662,-118.48488,Santa Monica State Beach
+s328,33.98625,-118.47635,Venice City Beach
+s329,33.98084,-118.45802,Marina Del Rey Beach - Mothers Beach
+s33,34.19035,-119.2445755,Oxnard Beach
+s330,32.53595,-117.1243,Border Field State Park
+s331,32.543409572,-117.125227806,Border Field State Park
+s332,32.566577296,-117.133205028,"Imperial Beach municipal beach, other"
+s333,32.6775,-117.17727,Coronado City beaches
+s334,39.0238,-123.691,Irish Beach
+s335,39.3774,-123.818,Jug Handle State Reserve
+s336,33.73872,-118.39394,Long Point
+s337,33.7363,-118.36,Portuguese Bend
+s338,33.71773,-118.32182,Royal Palms State Beach
+s339,33.7101,-118.29901,Point Fermin Park
+s34,34.18518,-119.2417984,Oxnard Beach
+s340,33.70936,-118.28302,Outer Cabrillo Beach
+s341,33.139292,-117.329032,Agua Hedionda Lagoon
+s342,38.23172,-122.9678532,Lawson's Landing
+s343,38.0254,-122.883263,Limantour Beach
+s344,36.624,-121.916,Lover's Point
+s345,41.0423,-124.12084,Luffenholtz Beach
+s346,39.48963,-123.7991894,MacKerricher State Park
+s347,39.0049,-123.697,Manchester SB
+s348,32.7688,-117.2109,Mission Bay
+s349,32.777266,-117.216636,Mission Bay
+s35,34.17873,-119.2384567,Oxnard Beach Park
+s350,32.7724,-117.222,Mission Bay
+s351,32.7765,-117.2111,Tecolote Shores
+s352,32.7732,-117.21,Tecolote Shores
+s353,32.784023,-117.21121,"Mission Bay, north pacific passage"
+s354,32.788086,-117.209866,Mission Bay
+s355,32.7969,-117.2119,"Mission Bay, De Anza Cove"
+s356,32.7949,-117.2213,"Mission Bay, Campland On The Bay"
+s357,32.78847,-117.217833,Mission Bay
+s358,32.7883,-117.2314,"Mission Bay, Crown Point Shores"
+s359,32.7823,-117.2325,Mission Bay
+s36,33.68818,-118.042,Bolsa Chica State Beach
+s360,32.779087,-117.23524,Mission Bay
+s361,35.37164,-120.8652582,Morro Bay City Beach
+s362,32.7816,-117.2398,"Mission Bay, Riviera Shores"
+s363,32.785328,-117.240997,"Mission Bay, Riviera Shores"
+s364,35.37618,-120.8645111,Morro Bay City Beach
+s365,32.7908,-117.2443,"Mission Bay, Fanuel Park"
+s366,32.7893,-117.2514,"Mission Bay, Sail Bay"
+s367,32.7826,-117.2492,"Mission Bay, Sail Bay"
+s368,35.3986,-120.868249,Morro Strand State Beach
+s369,32.7797,-117.2508,"Mission Bay, San Juan Cove"
+s37,34.16859,-119.233078,Hollywood Beach
+s370,32.7731,-117.2489,"Mission Bay, Santa Barbara Cove"
+s371,32.777014,-117.247557,"Mission Bay, Santa Barbara Cove"
+s372,32.7692,-117.2489,"Mission Bay, Mariners Basin"
+s373,32.7607,-117.2403,"Mission Bay, Quivera Basin"
+s374,32.7672,-117.2319,"Mission Bay, Sea World"
+s375,32.766503,-117.224988,"Mission Bay, Sea World"
+s376,32.7652,-117.2165,"Mission Bay, Sea World"
+s377,32.7737,-117.2402,"Mission Bay, Vacation Isle"
+s378,32.77088,-117.24468,"Mission Bay, Ventura Cove"
+s379,32.7625,-117.2493,"Mission Bay, Mariners Basin"
+s38,34.16328,-119.2302933,Hollywood Beach
+s380,36.52301,-121.92737,Monastery Beach
+s381,36.61187,-121.85772,Monterey Beach Hotel
+s382,37.992531,-122.452442,McNears Beach
+s383,33.45695,-117.6948,Dana Point Harbor
+s384,33.7121,-118.05581,Huntington Harbour
+s385,33.72734,-118.07557,Huntington Harbour
+s386,33.71686,-118.05816,Huntington Harbour
+s387,33.72471,-118.07639,Huntington Harbour
+s388,37.92081,-122.38672,Keller Beach (Contra Costa Co)
+s389,41.06164,-124.14884,Trinidad State Beach
+s39,34.15963,-119.22219,Hobie Beach
+s390,38.19956,-122.9219,Miller Park
+s391,38.105935,-122.849419,Millerton Point
+s392,37.54607,-122.5153025,Montara State Beach
+s393,41.03007,-124.1157,Moonstone Beach
+s394,36.69841,-121.80962,Marina State Beach
+s395,36.80803,-121.78874,Moss Landing State Beach
+s396,37.85932,-122.5763167,Muir Beach
+s397,39.1918,-123.763,Navarro River Redwood SP
+s398,40.95382,-124.12768,Mad River Beach Co. Park
+s399,39.4308,-123.811,Noyo River
+s4,34.290996,-119.338068,Emma Woods State Beach
+s40,34.15727,-119.2254257,Silverstrand Beach
+s400,36.85119,-121.81022,Pajaro Dunes Beach
+s401,36.89547,-121.83907,Sunset State Beach
+s402,36.93181,-121.86295,Manresa State Beach
+s403,36.95698,-121.88885,Hidden Beach
+s404,36.96891,-121.90765,Rio del Mar Beach
+s405,36.97167,-121.91395,Seacliff State Beach
+s406,36.97814,-121.93862,New Brighton State Beach
+s407,36.9717,-121.94977,Capitola City Beach
+s408,36.95564,-121.9717,Pleasure Point Beach
+s409,36.95609,-121.97853,"Moran Lake, County Beach"
+s41,34.15244,-119.2201004,Silverstrand Beach
+s410,36.95968,-121.98611,Corcoran Lagoon Beach
+s411,36.96034,-121.98948,Sunny Cove Beach
+s412,36.96162,-121.99801,Twin Lakes State Beach
+s413,36.96306,-122.00858,Seabright Beach
+s414,36.96337,-122.01484,Main Beach
+s415,36.96297,-122.01974,Main Beach
+s416,36.9614,-122.02386,Cowell Beach
+s417,36.95776,-122.02566,Cowell Beach
+s418,36.95174,-122.02849,Lighthouse Beach
+s419,36.95258,-122.04134,Mitchell's Cove Beach
+s42,33.70208,-118.05494,Bolsa Chica State Beach
+s420,36.94967,-122.05785,Natural Bridges State Beach
+s421,37.00909,-122.19368,San Vicente Beach
+s422,37.03921,-122.2295,Scott Creek Beach
+s423,33.172928508,-117.366051164,"Oceanside municipal beach, other"
+s424,33.1765,-117.3696,Buccaneer Beach
+s425,33.179485,-117.373522,"Oceanside municipal beach, other"
+s426,33.182386087,-117.374571149,"Oceanside municipal beach, other"
+s427,33.190325855,-117.381868469,"Oceanside municipal beach, other"
+s428,33.1937,-117.3843,"Oceanside municipal beach, other"
+s429,33.1966,-117.3869,"Oceanside municipal beach, other"
+s43,33.57833,-117.84916,Crystal Cove State Park
+s430,33.201559515,-117.392202744,Harbor Beach
+s431,33.2044,-117.3941,Harbor Beach
+s432,35.10057,-120.6312982,Oceano Dunes State Rec Area
+s433,35.10542,-120.6319792,Oceano Dunes State Rec Area
+s434,35.10834,-120.6324927,Oceano Dunes State Rec Area
+s435,37.7917,-122.484926,Baker Beach
+s436,37.78977,-122.48741,Baker Beach
+s437,37.78816,-122.49136,China Beach
+s438,37.77492,-122.51351,Ocean Beach
+s439,37.7638,-122.511,Ocean Beach
+s44,33.63311,-117.96602,Huntington State Beach
+s440,37.74891,-122.50996,Ocean Beach
+s441,37.73567,-122.50769,Ocean Beach
+s442,37.71526,-122.50476,Ocean Beach
+s443,33.208196,-117.394991,Oceanside Harbor
+s444,33.54658,-117.80147,Doheny State Beach
+s445,35.17783,-120.7482238,Olde Port Beach
+s446,33.5905,-117.8685,Newport Beach
+s447,33.58366,-117.8763333,Crystal Cove State Park
+s448,33.73877,-118.10789,Seal Beach Surfside
+s449,33.73664,-118.10214,Seal Beach Surfside
+s45,33.6265,-117.95384,Newport Beach
+s450,33.416,-117.6180079,San Clemente City Beach
+s451,33.47611,-117.72583,Monarch Beach
+s452,37.8941,-122.4575,Paradise Cove
+s453,35.1359,-120.6426598,Pismo State Beach
+s454,35.14104,-120.6456298,Pismo State Beach
+s455,37.2659,-122.41133,Pescadero State Beach
+s456,36.23801,-121.81553,Julia Pfeiffer Burns State Beach
+s457,35.61409,-121.1476715,San Simeon Beach
+s458,37.50207,-122.492821,Pillar Point Harbor
+s459,37.50025,-122.4958231,Pillar Point Harbor
+s46,34.35218,-119.4281006,Oil Piers Beach
+s460,32.5847,-117.133,"Imperial Beach municipal beach, other"
+s461,32.6653,-117.2432,non-accessible or restricted access shoreline on Pt. Loma
+s462,32.680475616,-117.2488,non-accessible or restricted access shoreline on Pt. Loma
+s463,32.693364,-117.260691,non-accessible or restricted access shoreline on Pt. Loma
+s464,32.719325627,-117.256944364,Sunset Cliffs Park
+s465,32.746736106,-117.254942461,Ocean Beach
+s466,32.7491121,-117.253271417,Ocean Beach
+s467,32.771314863,-117.253558792,Mission Beach
+s468,37.29803,-122.4063,Pomponio State Beach
+s469,39.4592,-123.808963,Pudding Creek Beach
+s47,34.14739,-119.2168274,Silverstrand Beach
+s470,32.55358,-117.06321,Tijana River
+s471,37.612009,-122.496908,Rockaway Beach
+s472,37.830135,-122.536869,Rodeo Beach
+s473,37.48842,-122.4562204,Roosevelt State Beach
+s474,39.3295,-123.805,Russian Gulch SP
+s475,33.46959,-117.71826,Dana Point
+s476,33.46071,-117.6965,Doheny State Beach
+s477,33.51326,-117.75723,Aliso County Beach
+s478,33.45096,-117.6612,Capistrano Bay District
+s479,33.51684,-117.76118,Laguna Beach
+s48,34.14134,-119.1951523,Port Hueneme Beach Park
+s480,33.44762,-117.65509,Capistrano Bay District
+s481,33.51919,-117.76302,Laguna Beach
+s482,33.52963,-117.77359,Laguna Beach
+s483,33.44125,-117.64636,Poche County Beach
+s484,33.43065,-117.63183,San Clemente City Beach
+s485,33.42074,-117.62134,San Clemente City Beach
+s486,33.40515,-117.60689,San Clemente State Beach
+s487,33.3958,-117.60024,San Clemente State Beach
+s488,33.48908,-117.73584,Aliso County Beach
+s489,33.46039,-117.67812,Doheny State Beach
+s49,34.13899,-119.1892395,Ormond Beach
+s490,33.49756,-117.74138,Aliso County Beach
+s491,33.50051,-117.74504,South Laguna Beach
+s492,33.457868,-117.673368,Doheny State Beach
+s493,33.50339,-117.74719,Aliso County Beach
+s494,33.45621,-117.6707,Doheny State Beach
+s495,33.50755,-117.75087,Aliso County Beach
+s496,38.35631,-123.0685373,Salmon Creek State Park Beach
+s497,37.32098,-122.40321,San Gregorio State Beach
+s498,32.760031,-117.247919,Mission Bay
+s499,33.379,-117.5725,San Onofre State Beach
+s5,34.27888,-119.3158417,Seaside Wilderness Park Beach
+s50,34.13577,-119.1836472,Ormond Beach
+s500,33.383,-117.576,San Onofre State Beach
+s501,36.60963,-121.89537,San Carlos Beach
+s502,38.867,-123.656,Schooner Bay
+s503,37.8640924,-122.489744,Schoonmaker Beach
+s504,36.63,-121.93,Asilomar State Beach
+s505,32.991319,-117.274819,Solana Beach City Beaches
+s506,32.996569,-117.276194,Solana Beach City Beaches
+s507,33.001319,-117.278388,Cardiff State Beach
+s508,33.005833,-117.278472,Cardiff State Beach
+s509,33.0118911,-117.2803,Cardiff State Beach
+s51,34.11953,-119.160408,Ormond Beach
+s510,33.0157,-117.281912465,Cardiff State Beach
+s511,33.019055,-117.2842,San Elijo State Beach
+s512,35.16669,-120.6936686,Sewers
+s513,37.62994,-122.4946839,Sharp Park Beach
+s514,36.6104,-121.94788,Spanish Bay Beach
+s515,35.15975,-120.6860086,Spyglass Park
+s516,36.61535,-121.85452,Seaside Beach
+s517,36.56601,-121.94146,Stillwater Cove
+s518,38.54697,-123.2976107,Still Water Cove Regional Park Beach
+s519,37.896007,-122.640577,Stinson Beach
+s52,34.0878,-119.0653305,Point Mugu Beach
+s520,37.891805,-122.63576,Stinson Beach
+s521,37.759396,-122.265284,Crown Beach (Alameda Co)
+s522,37.499732,-122.468894,Surfers Beach
+s523,39.5599,-123.768,Ten Mile River
+s524,32.541689,-117.044857,Tijana River
+s525,39.27321,-123.7912334,Van Damme SP
+s526,39.47224,-123.8047192,Virgin Creek
+s527,36.53965,-121.93095,Carmel River State Beach
+s528,39.65197,-123.7851731,Wages Creek
+s529,37.762876,-122.27274,Crown Beach (Alameda Co)
+s53,34.0752,-119.0237045,Thornhill Broome Beach
+s530,34.416815,-119.63439,Hammonds
+s531,34.402075,-119.697167,Leadbetter
+s532,34.409695,-119.881828,Coal Oil Point
+s533,34.457864,-120.022201,El Capitan State Beach
+s534,34.972529,-120.649369,Guadalupe Dunes
+s535,34.417426,-119.647827,Butterfly Beach
+s536,34.416985,-119.825805,Goleta Beach
+s537,34.414633,-119.780135,Hope Ranch Beach
+s538,34.470819,-120.226901,Gaviota State Beach
+s539,34.512227,-120.503554,Jalama Beach
+s54,34.070354,-119.014049,Sycamore Cove Beach
+s540,34.6915,-120.6040278,Ocean Beach
+s541,34.416563,-119.666755,East Beach
+s542,34.47017,-120.1189722,Arroyo Quemado
+s543,34.412114,-119.686813,East Beach
+s544,34.39317,-119.5249444,Carpinteria City
+s545,34.402583,-119.742901,Arroyo Burro
+s546,34.390148,-119.520418,Carpinteria State
+s547,34.462652,-120.06988,Refugio State Beach
+s548,34.43147,-119.9169444,Haskell's Beach
+s549,37.708,-122.502,All_San_Mateo_County
+s55,34.06142,-118.9861298,Deer Creek Beach
+s550,37.7694,-122.2915,Alameda Point
+s551,33.68353,-118.03553,Bolsa Chica State Beach
+s552,32.77605,-117.2382,"Mission Bay, Vacation Isle"
+s553,41.05,-124.13,Old Home Beach
+s554,34.418315,-119.594992,Summerland Beach
+s555,37.596579,-122.505776,Pacifica State Beach
+s556,37.59831,-122.50278888,Pacifica State Beach
+s557,37.54965,-122.28582,Lakeshore Park
+s558,37.5717,-122.279,Kiteboard Beach
+s559,37.8069,-122.4683,Crissy Field
+s56,34.0522,-118.9645157,County Line Beach
+s560,35.07648,-120.62924,Oceano Dunes State Rec Area
+s561,33.7418,-118.379,Abalone Cove
+s562,33.79362,-118.40684,Bluff Cove
+s563,37.76827,-122.278283,Crown Beach (Alameda Co)
+s564,37.5037,-122.4857,Pillar Point Harbor
+s565,37.5023,-122.4764,Pillar Point Harbor
+s566,34.364201,-119.450103,La Conchita Beach
+s567,34.051551,-118.959972,County Line Beach
+s568,33.51672,-117.6124,Laguna Beach
+s569,33.5371,-117.78056,Laguna Beach
+s57,34.33778,-119.4122467,Hobson County Park Beach
+s570,33.45311,-117.66536,Capistrano Bay District
+s571,33.4603,-117.67056,Doheny State Beach
+s572,33.54475,-117.79458,Laguna Beach
+s573,33.41323,-117.61379,San Clemente City Beach
+s574,33.42296,-117.62335,San Clemente City Beach
+s575,33.40814,-117.60979,San Clemente City Beach
+s576,33.43271,-117.63484,San Clemente City Beach
+s577,33.4352,-117.63807,San Clemente City Beach
+s578,35.17845,-120.73785,Avila Beach
+s579,33.01063,-117.277194,San Elijo State Beach
+s58,34.047184,-118.950487,Staircase Beach
+s580,32.887509,-117.250756,Encinitas City Beaches
+s581,33.084929,-117.307034,Carlsbad municipal beach
+s582,32.82011,-117.280195,La Jolla Shores Beach
+s583,32.812055,-117.271647,La Jolla Shores Beach
+s584,33.237611,-117.395997,San Onofre State Beach
+s585,33.211009,-117.379646,Oceanside Harbor
+s586,32.599036,-117.115288,San Diego Bay
+s587,32.805059,-117.222619,"Mission Bay, Campland On The Bay"
+s588,32.927437,-117.246609,Torrey Pines State Beach
+s589,32.944329,-117.107885,Torrey Pines State Beach
+s59,34.33181,-119.4023743,Rincon Parkway North
+s590,33.018488,-117.248797,San Elijo State Beach
+s591,33.121792,-117.324286,Carlsbad State Beach
+s592,33.052792,-117.288795,Moonlight Beach
+s593,32.694884,-117.123227,San Diego Bay
+s594,33.180717,-117.332139,"Oceanside municipal beach, other"
+s595,32.777425,-117.063253,Central County Beaches
+s596,32.7892,-117.2134,Mission Bay
+s597,33.35074,-118.3284295,Avalon Beach
+s598,37.56337,-122.26047,"Erckenbrack Park, Foster City"
+s599,33.427066,-117.628383,San Clemente City Beach
+s6,33.64866,-117.99236,Huntington City Beach
+s60,33.63838,-117.97541,Huntington State Beach
+s600,33.9935842,-118.4824055,Venice City Beach
+s601,34.0306,-118.7111,Puerco Beach
+s602,34.0329,-118.741,Dan Blocker County Beach
+s603,34.0138,-118.7918,Point Dume County Beach
+s604,34.0319,-118.7242,Point Dume County Beach
+s605,34.0253,-118.7656,Escondido Beach
+s606,34.0383,-118.6731,Carbon Beach
+s607,34.039,-118.8929,El Pescador State Beach
+s608,34.0378,-118.8747,El Matador State Beach
+s609,34.0171,-118.7897,Paradise Cove
+s61,33.62222,-117.94431,Newport Beach
+s610,34.0362,-118.6364,La Costa Beach
+s611,34.0253392,-118.5977,Las Tunas County Beach
+s612,33.844285,-118.395041,Seaside Lagoon
+s613,33.9444,-118.4442,Dockweiler State Beach
+s614,34.02530412,-118.566,Will Rogers State Beach
+s615,34.0379,-118.5557,Will Rogers State Beach
+s616,37.558744,-122.254003,"Marlin Park, Foster City"
+s617,37.56658,-122.26061,"Gull Park, Foster City"
+s618,36.842,-121.807,Zmudowski State Beach
+s619,36.616246,-121.899599,Maccabee Beach
+s62,34.31897,-119.3917542,Faria County Park Beach
+s620,32.631769,-117.141885,Silver Strand State Beach
+s621,32.626401,-117.139424,Silver Strand State Beach
+s622,32.674066,-117.1723,Coronado City beaches
+s623,35.346451,-120.844195,Morro Bay City Beach
+s624,38.004967,-122.708239,All_Marin_County
+s625,38.0648,-122.8055,All_Marin_County
+s626,32.98210361,-117.27319855,Solana Beach City Beaches
+s627,37.763431,-122.386861,Crane Cove Park
+s628,32.739,-117.25511,Ocean Beach
+s629,32.569389,-117.133023,"Imperial Beach municipal beach, other"
+s63,34.3208,-119.375824,Mandos Cove Beach
+s630,32.700209,-117.172758,Coronado north beach
+s631,32.75968,-117.254057,Mission Beach
+s632,34.408285,-119.856294,Isla Vista Beach
+s633,32.7113073,-117.1729191,San Diego Bay
+s634,32.782904,-117.216885,Mission Bay
+s635,32.656041,-117.0900565,San Diego Bay
+s636,32.6509621,-117.1018784,San Diego Bay
+s637,32.6390999,-117.1144868,San Diego Bay
+s638,32.6478557,-117.1194895,San Diego Bay
+s639,34.419225,-119.626438,Miramar
+s64,34.31736,-119.3669586,Solimar Beach
+s640,32.804155,-117.26144,Pacific Beach
+s641,36.959759,-121.965114,Hooper's Beach
+s642,36.961725,-121.895663,Hidden Beach
+s643,32.85056,-117.26362,La Jolla Shores Beach
+s644,37.024505,-122.216383,All_Santa_Cruz_County
+s645,36.9999136,-122.18188409,All_Santa_Cruz_County
+s65,33.6417,-117.98126,Huntington State Beach
+s66,33.61665,-117.93684,Newport Beach
+s67,35.17806,-120.7328414,Avila Beach
+s68,39.226931,-123.7699,Albion River
+s69,41.4647,-124.067,All_Humboldt_County
+s7,33.6096,-117.93094,Newport Beach
+s70,34.0452,-118.945,All_LosAngeles_County
+s71,38.2538,-122.969,All_Marin_County
+s72,39.6617,-123.787,All_Mendocino_County
+s73,36.8465,-121.808,All_Monterey_County
+s74,37.8085,-122.421,All_San_Francisco_County
+s75,35.6406,-121.195,All_San_Luis_Obispo_County
+s76,33.3869,-117.596,All_SanDiego_County
+s77,34.9694,-120.65,All_Santa_Barbara_County
+s78,37.0975,-122.281,All_Santa_Cruz_County
+s79,38.7686,-123.535,All_Sonoma_County
+s8,34.27301,-119.3050308,Surfers Point at Seaside
+s80,38.8024,-123.584,Anchor Bay
+s81,37.56022,-122.2911306,Aquatic Park
+s82,38.9143,-123.71,Arena Cove
+s83,33.75012,-118.1299286,Long Beach
+s84,33.74454,-118.1191635,Long Beach
+s85,33.75447,-118.1320419,Alamitos Bay Beach
+s86,33.75965,-118.1191635,Alamitos Bay Beach
+s87,33.75774,-118.1479797,Long Beach
+s88,33.75119,-118.1264496,Alamitos Bay Beach
+s89,33.76393,-118.1784286,Long Beach
+s9,34.274409,-119.297644,Promenade Park Beach
+s90,33.76345,-118.1736221,Long Beach
+s91,33.76271,-118.1683807,Long Beach
+s92,33.76135,-118.1624527,Long Beach
+s93,33.75859,-118.1516571,Long Beach
+s94,33.755,-118.1403809,Long Beach
+s95,33.7518,-118.1333084,Long Beach
+s96,33.7472,-118.1240234,Long Beach
+s97,33.75806,-118.1302185,Alamitos Bay Beach
+s98,33.75956,-118.1549377,Long Beach
+s99,33.75641,-118.1441803,Long Beach
