@@ -45,7 +45,7 @@
   지형 비중은 지역을 외운 몫일 수 있음 → 최종 평가의 '위성 판독 제외'·'정적 피처만' 비교로 확인할 것.
 
 ### 이어서 할 일 (우선순위)
-1. **OSM 마무리 → 최종 평가**: `fetch.py osm`(52격자 중 48 완료 시점에 중단될 수 있음 — 다시 실행하면 남은 격자만 받음) → `build.py` → `evaluate.py`.
+1. **최종 평가 (OSM 포함)**: `fetch.py osm`(커밋된 격자 합치기, 몇 초) → `build.py` → `evaluate.py`.
    결과를 위 '현재 결과'에 갱신 (주 모델 3 seed, 비교 모델 1 seed).
 2. **모델 용량 (기대 효과 가장 큼, 비용 작음)**: `PARAMS_CLS`(깊이 2)는 286행용. 56만 행에서는 '비 × 갇힌 만' 상호작용을 못 배울 수 있다.
    **결과 보고 고르지 않도록**: 기준일 2010–2017 기간으로 깊이(2·4·6)·min_child_weight를 정하고, 2018–2025 기간에서 한 번만 확인.
@@ -57,8 +57,7 @@
 - 채택 규칙(제안, 상위 프로젝트와 같음): 주 모델 대비 기간 안 쌍 AUC 차이의 95% 구간 하한 > 0 일 때만 채택, 채택된 것끼리 조합은 마지막에 한 번.
 
 ## 다른 컴퓨터에서 이어서 하기 — 자료 받기부터
-저장소에 커밋된 자료: `data/site_labels.csv`(위성 LLM 판독 646곳), `data/sites.csv`(판독 지점 좌표), `data/osm/cell_*.csv`(OSM 격자별 결과 — 푸시 시점 52개 중 48개.
-`fetch.py osm`을 다시 돌리면 남은 격자만 받고 `osm_features.csv`를 만든다).
+저장소에 커밋된 자료: `data/site_labels.csv`(위성 LLM 판독 646곳), `data/sites.csv`(판독 지점 좌표), `data/osm/cell_*.csv`(OSM 격자별 결과 52개 전부 — `fetch.py osm`을 돌리면 내려받기 없이 바로 `osm_features.csv`를 만든다).
 나머지는 `.gitignore`로 빠져 있으니 아래 순서로 받는다. 모두 키·로그인 없음.
 ```bash
 cd bacteria
@@ -77,7 +76,7 @@ curl -o data/ghcnd-inventory.txt https://www.ncei.noaa.gov/pub/data/ghcn/daily/g
 .venv/bin/python fetch.py weather_ghcn
 # 3) 지형 — AWS Terrain Tiles (수 분)
 .venv/bin/python fetch.py dem
-# 4) 주변 시설 — OSM Overpass. 커밋된 격자는 건너뛰고 남은 격자만 받음 (서버 상태에 따라 수 분~수십 분)
+# 4) 주변 시설 — OSM. 격자 52개가 커밋돼 있어 내려받기 없이 합치기만 함 (몇 초)
 .venv/bin/python fetch.py osm
 # (위성 타일은 site_labels.csv가 있으니 불필요. 다시 판독할 때만: .venv/bin/python fetch.py tiles)
 
